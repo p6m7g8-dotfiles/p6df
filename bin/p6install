@@ -27,7 +27,7 @@ p6_usage() {
 Usage: bin/p6install [-D|-d] [cmd]
 
 Options:
-  -D    debeug off
+  -D    debug off
   -d	debug on
 EOF
 
@@ -60,7 +60,7 @@ p6main() {
     shift 1
   fi
 
-  # security 101: only allow valid comamnds
+  # security 101: only allow valid commands
   case $cmd in
   help) p6_usage ;;
   install) cmd=install ;;
